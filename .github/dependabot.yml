@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /poker-ui
+    schedule:
+      interval: weekly
+    # Security updates only; no scheduled version-update PRs.
+    open-pull-requests-limit: 0
+    groups:
+      # Angular framework packages pin exact peer versions of each other,
+      # so they must always be bumped together.
+      angular:
+        applies-to: security-updates
+        patterns:
+          - "@angular/*"
