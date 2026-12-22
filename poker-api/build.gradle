@@ -31,7 +31,7 @@ dependencies {
     constraints {
         // Spring Boot 4.1.1's BOM still manages Tomcat 11.0.24; pin forward to 11.0.25,
         // which fixes GHSA-h3x4-894j-xpx5, GHSA-9xv2-5v5q-p794 and GHSA-gcx9-497g-6cp6.
-        implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.25'
+        implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.29'
         implementation 'org.apache.tomcat.embed:tomcat-embed-el:11.0.25'
         implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:11.0.25'
     }
